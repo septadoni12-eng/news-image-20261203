@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261203-blue)](https://make.fun/bounty/news-image-20261203)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entry: entry.png](https://img.shields.io/badge/entry-entry.png-green)](entry.png)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/septadoni12-eng/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/septadoni12-eng/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 # Thursday, 3 December 2026: LNG tanker hit near Hormuz, UK-EU deal and 32 more stories — 7 regions, one front page
 
